@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Movie Buddy",
+  "version": "1.0",
+  "permissions": [
+    "tabCapture",
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
