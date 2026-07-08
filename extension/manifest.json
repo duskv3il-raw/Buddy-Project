@@ -1,13 +1,18 @@
 {
   "manifest_version": 3,
   "name": "Movie Buddy",
+  "icons":{"16":"images/1.png"},
+  "description":"A minimal extension",
   "version": "1.0",
   "permissions": [
     "tabCapture",
     "tabs"
   ],
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon":{
+        "16":"images/1.png"
+    }
   },
   "background": {
     "service_worker": "background.js"
